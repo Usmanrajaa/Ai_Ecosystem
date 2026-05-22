@@ -1,0 +1,29 @@
+[
+  {
+    "slug": "deploy-ml-model-aws",
+    "title": "How to Deploy Your First ML Model on AWS",
+    "excerpt": "Step-by-step guide to deploying a TensorFlow model using EC2 and S3.",
+    "date": "2025-03-15",
+    "author": "Usman Raja",
+    "tags": ["deployment", "aws", "mlops"],
+    "content": "Full article content goes here..."
+  },
+  {
+    "slug": "docker-for-ai-products",
+    "title": "Docker for AI Products: A Beginner's Guide",
+    "excerpt": "Containerize your ML models and streamline deployment with Docker.",
+    "date": "2025-03-10",
+    "author": "Usman Raja",
+    "tags": ["docker", "devops", "containers"],
+    "content": "Full article content goes here..."
+  },
+  {
+    "slug": "ci-cd-ml-pipelines",
+    "title": "CI/CD for ML Pipelines with GitHub Actions",
+    "excerpt": "Automate testing and deployment of your machine learning models.",
+    "date": "2025-03-05",
+    "author": "Usman Raja",
+    "tags": ["cicd", "github-actions", "mlops"],
+    "content": "Full article content goes here..."
+  }
+]

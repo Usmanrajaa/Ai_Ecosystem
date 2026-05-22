@@ -1,0 +1,53 @@
+[
+  {
+    "id": "end-to-end-ai-product",
+    "title": "End-to-End AI Product Development",
+    "duration": "12 weeks",
+    "level": "Intermediate",
+    "description": "Build and deploy a production-ready AI product from scratch using modern tools and best practices.",
+    "modules": [
+      "AI Product ideation & scoping",
+      "ML model building (PyTorch/TensorFlow)",
+      "API Development (FastAPI)",
+      "Containerization (Docker)",
+      "Kubernetes basics",
+      "CI/CD for ML",
+      "Monitoring & Logging"
+    ],
+    "outcome": "You will have a deployed AI product on cloud.",
+    "price": "Free",
+    "instructor": "Usman Raja"
+  },
+  {
+    "id": "mlops-fundamentals",
+    "title": "MLOps Fundamentals",
+    "duration": "8 weeks",
+    "level": "Beginner",
+    "description": "Learn the core concepts of MLOps: versioning, pipelines, monitoring, and more.",
+    "modules": [
+      "Data versioning with DVC",
+      "Model registry",
+      "CI/CD pipelines",
+      "Monitoring drift"
+    ],
+    "outcome": "Set up a complete MLOps pipeline.",
+    "price": "Free",
+    "instructor": "Usman Raja"
+  },
+  {
+    "id": "deploy-ai-at-scale",
+    "title": "Deploy AI at Scale",
+    "duration": "10 weeks",
+    "level": "Advanced",
+    "description": "Scale your AI applications using Kubernetes, Kubeflow, and serverless.",
+    "modules": [
+      "Kubernetes for ML",
+      "Kubeflow pipelines",
+      "Serverless inference",
+      "Auto-scaling"
+    ],
+    "outcome": "Deploy high‑traffic AI services.",
+    "price": "Free",
+    "instructor": "Usman Raja"
+  }
+]

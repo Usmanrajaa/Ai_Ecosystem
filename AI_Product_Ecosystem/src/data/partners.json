@@ -1,0 +1,6 @@
+[
+  { "name": "IIT Madras", "logo": "/partners/iitm.png", "url": "https://www.iitm.ac.in" },
+  { "name": "NVIDIA", "logo": "/partners/nvidia.png", "url": "https://www.nvidia.com" },
+  { "name": "Hugging Face", "logo": "/partners/hf.png", "url": "https://huggingface.co" },
+  { "name": "AWS", "logo": "/partners/aws.png", "url": "https://aws.amazon.com" }
+]
